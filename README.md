@@ -61,6 +61,7 @@ Here are some guide to get started.
 1. [AWS Sagemaker Studio](https://studiolab.sagemaker.aws/)
 2. [Kubeflow](https://www.kubeflow.org/)
 3. [MLFlow](https://mlflow.org/)
+4. [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## MLOPS Courses
 
